@@ -1,23 +1,21 @@
-### 1 Install Python 2.7 and Django Framework 1.9
+### 0 Ensure you have Python 2.X, git, and pip installed on your machine
 
-**Python 2.7.x**
-https://www.python.org/downloads/
+### 1 Install Django and Virtualenv
 
-**Django 1.9.x**
-https://docs.djangoproject.com/en/1.9/intro/install/
+pip install django virtualenv
 
 ### 2 Clone the repository
 
 Via https
 
-    git clone https://github.com/vitorfs/bootcamp.git
+    git clone https://github.com/JWeesner/DjangoMetrics.git
 
 or via ssh
 
-    git clone git@github.com:vitorfs/bootcamp.git
+    git clone git@github.com:JWeesner/DjangoMetrics.git
 
 ### 3 Install dependencies
-On the project root there is a requirements.pip file. Make sure you install all the required dependencies before running Bootcamp
+On the project root there is a requirements.pip file
 
     pip install -U -r requirements.txt
 
