@@ -1,4 +1,8 @@
+1 Install Python 2.7 and Django Framework 1.9
 
+Python 2.7.x https://www.python.org/downloads/
+
+Django 1.9.x https://docs.djangoproject.com/en/1.9/intro/install/
 
 ### 2 Clone the repository
 
