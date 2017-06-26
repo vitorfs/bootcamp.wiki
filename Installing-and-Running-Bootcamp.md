@@ -1,8 +1,4 @@
-### 0 Ensure you have Python 2.X, git, and pip installed on your machine
 
-### 1 Install Django and Virtualenv
-
-pip install django virtualenv
 
 ### 2 Clone the repository
 
