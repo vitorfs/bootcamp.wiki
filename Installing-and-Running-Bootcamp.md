@@ -4,11 +4,11 @@
 
 Via https
 
-    git clone https://github.com/JWeesner/DjangoMetrics.git
+    git clone https://github.com/vitorfs/bootcamp.git
 
 or via ssh
 
-    git clone git@github.com:JWeesner/DjangoMetrics.git
+    git clone git@github.com:vitorfs/bootcamp.git
 
 ### 3 Install dependencies
 On the project root there is a requirements.pip file
