@@ -2,7 +2,7 @@
 
 Python 2.7.x https://www.python.org/downloads/
 
-Django 1.9.x https://docs.djangoproject.com/en/1.9/intro/install/
+Django 1.10.x https://docs.djangoproject.com/en/1.10/intro/install/
 
 ### 2 Clone the repository
 
@@ -22,7 +22,7 @@ On the project root there is a requirements.pip file
 **Note:** If you are having problems with Pillow installation please take a look on a detailed installation guide at: http://pillow.readthedocs.org/en/latest/installation.html
 
 ### 4 Python Decouple
-As the project uses **[python-decouple][0]** you will need to create a file named **.env** on the root of the project with three values, as following:
+As the project uses **[python-decouple][0]** you will need to create a file named **.env** on the root of the project with at least the three following values:
 
     DEBUG=True
     SECRET_KEY='mys3cr3tk3y'
@@ -30,7 +30,7 @@ As the project uses **[python-decouple][0]** you will need to create a file name
 
 **Note:** You can use Django methods to create a new SECRET_KEY https://github.com/django/django/blob/master/django/core/management/commands/startproject.py
 
-**Note 2:** To use sqlite on development environment you can change the DATABASE_URL to something like 'sqlite:////Users/vitorfs/Development/bootcamp/db.sqlite3
+**Note 2:** To use sqlite on development environment you can change the DATABASE_URL to something like 'sqlite:////path/to/root/folder/random_name.sqlite3
 
 ### 5 Syncdb
  
