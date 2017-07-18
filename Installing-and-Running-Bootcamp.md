@@ -1,6 +1,6 @@
-### 1 Install Python 2.7 and Django Framework 1.9
+### 1 Install Python 2.7/3.5 and Django Framework 1.10
 
-Python 2.7.x https://www.python.org/downloads/
+Python 2.7.x/3.5.x https://www.python.org/downloads/
 
 Django 1.10.x https://docs.djangoproject.com/en/1.10/intro/install/
 
