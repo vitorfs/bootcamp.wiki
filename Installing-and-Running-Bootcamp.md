@@ -1,4 +1,4 @@
-### 1 Install Python 2.7/3.5 and Django Framework 1.10
+### 1 Install Python 2.7/3.5 and Django Framework > 1.10
 
 Python 2.7.x/3.5.x https://www.python.org/downloads/
 
@@ -25,12 +25,14 @@ On the project root there is a requirements.pip file
 As the project uses **[python-decouple][0]** you will need to create a file named **.env** on the root of the project with at least the three following values:
 
     DEBUG=True
-    SECRET_KEY='mys3cr3tk3y'
-    DATABASE_URL='postgres://u_bootcamp:p4ssw0rd@localhost:5432/bootcamp'
+    SECRET_KEY=mys3cr3tk3y
+    DATABASE_URL=postgres://u_bootcamp:p4ssw0rd@localhost:5432/bootcamp
 
 **Note:** You can use Django methods to create a new SECRET_KEY https://github.com/django/django/blob/master/django/core/management/commands/startproject.py
 
 **Note 2:** To use sqlite on development environment you can change the DATABASE_URL to something like 'sqlite:////path/to/root/folder/random_name.sqlite3
+
+**Note 3:** For additional help, we added to the repository the file `.env.example` which contains a list of variables values to be elevated to environmental values, and than you can use as a template to create the `.env` file required by the project.
 
 ### 5 Syncdb
  
