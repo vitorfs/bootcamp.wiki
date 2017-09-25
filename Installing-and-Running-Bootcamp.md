@@ -6,23 +6,23 @@ Django 1.10.x https://docs.djangoproject.com/en/1.10/intro/install/
 
 ### 2 Clone the repository
 
-Via https
+via HTTPS
 
     git clone https://github.com/vitorfs/bootcamp.git
 
-or via ssh
+or via SSH
 
     git clone git@github.com:vitorfs/bootcamp.git
 
 ### 3 Install dependencies
-On the project root there is a requirements.pip file
+At the project root there is a requirements.txt file
 
     pip install -U -r requirements.txt
 
-**Note:** If you are having problems with Pillow installation please take a look on a detailed installation guide at: http://pillow.readthedocs.org/en/latest/installation.html
+**Note:** If you are having problems with Pillow installation please take a look at a detailed installation guide at: http://pillow.readthedocs.org/en/latest/installation.html
 
 ### 4 Python Decouple
-As the project uses **[python-decouple][0]** you will need to create a file named **.env** on the root of the project with at least the three following values:
+As the project uses **[python-decouple][0]** you will need to create a file named **.env** at the root of the project with at least the three following values:
 
     DEBUG=True
     SECRET_KEY=mys3cr3tk3y
@@ -30,9 +30,9 @@ As the project uses **[python-decouple][0]** you will need to create a file name
 
 **Note:** You can use Django methods to create a new SECRET_KEY https://github.com/django/django/blob/master/django/core/management/commands/startproject.py
 
-**Note 2:** To use sqlite on development environment you can change the DATABASE_URL to something like 'sqlite:////path/to/root/folder/random_name.sqlite3
+**Note 2:** To use sqlite on a development environment, you can change the DATABASE_URL to something like 'sqlite:////path/to/root/folder/random_name.sqlite3
 
-**Note 3:** For additional help, we added to the repository the file `.env.example` which contains a list of variables values to be elevated to environmental values, and than you can use as a template to create the `.env` file required by the project.
+**Note 3:** For additional help, we added to the repository the file `.env.example` which contains a list of variable values to be elevated to environmental values, and then, you can use it as a template to create the `.env` file required by the project.
 
 ### 5 Syncdb
  
