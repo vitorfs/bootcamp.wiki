@@ -15,9 +15,15 @@ or via SSH
     git clone git@github.com:vitorfs/bootcamp.git
 
 ### 3 Install dependencies
-At the project root there is a requirements.txt file
+At the project root there is a requirements folder which contains three `.txt` files.
 
-    pip install -U -r requirements.txt
+For development, install the file named `local.txt`:
+
+    pip install -U -r requirements/local.txt
+
+For deployment, install the file named `production.txt`:
+
+    pip install -U -r requirements/production.txt
 
 **Note:** If you are having problems with Pillow installation please take a look at a detailed installation guide at: http://pillow.readthedocs.org/en/latest/installation.html
 
