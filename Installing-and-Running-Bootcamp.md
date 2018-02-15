@@ -1,8 +1,8 @@
-### 1 Install Python 2.7/3.5 and Django Framework > 1.10
+### 1 Install Python 2.7/3.5 and Django Framework > 1.11
 
-Python 2.7.x/3.5.x https://www.python.org/downloads/
+[Python version 2.7.x/3.5.x](https://www.python.org/downloads/)
 
-Django 1.10.x https://docs.djangoproject.com/en/1.10/intro/install/
+[Django version 1.11.x](https://docs.djangoproject.com/en/1.11/intro/install/) or up.
 
 ### 2 Clone the repository
 
@@ -25,27 +25,33 @@ For deployment, install the file named `production.txt`:
 
     pip install -U -r requirements/production.txt
 
-**Note:** If you are having problems with Pillow installation please take a look at a detailed installation guide at: http://pillow.readthedocs.org/en/latest/installation.html
+**Note:** If you are having problems with Pillow installation please take a look at the detailed installation guide in the [documentation](http://pillow.readthedocs.org/en/latest/installation.html)
 
-### 4 Python Decouple
-As the project uses **[python-decouple][0]** you will need to create a file named **.env** at the root of the project with at least the three following values:
+### 4 Python Decouple and database setup
+The project has been conceived to work with PostgreSQL, which you can obtain from their [home page](https://www.postgresql.org/).
+
+As the project uses **[python-decouple][https://github.com/henriquebastos/python-decouple]** you will need to create a file named **.env** at the root of the project with at least the three following values:
 
     DEBUG=True
     SECRET_KEY=mys3cr3tk3y
     DATABASE_URL=postgres://u_bootcamp:p4ssw0rd@localhost:5432/bootcamp
 
-**Note:** You can use Django methods to create a new SECRET_KEY https://github.com/django/django/blob/master/django/core/management/commands/startproject.py
+**Note:** You can use Django methods to create a [new SECRET_KEY](https://github.com/django/django/blob/master/django/core/management/commands/startproject.py)
 
-**Note 2:** To use sqlite on a development environment, you can change the DATABASE_URL to something like 'sqlite:////path/to/root/folder/random_name.sqlite3
+**Note 2:** To use sqlite on a development environment, you can change the `DATABASE_URL` to something like
+
+    sqlite:////path/to/root/folder/random_name.sqlite3
 
 **Note 3:** For additional help, we added to the repository the file `.env.example` which contains a list of variable values to be elevated to environmental values, and then, you can use it as a template to create the `.env` file required by the project.
 
-### 5 Syncdb
- 
+### 5 Running Redis
+Bootcamp implements the package [django-channels](https://github.com/django/channels), which requires a proper backend as a channel layer, you can download the version of your choice (v3.x) at their [home page](https://redis.io/); once deployed, remember to configure properly the variable `REDIS_URL` to your `.env` file, as provided in the `env.example` file.
+
+### 6 Database migrations
+After connecting the database, remember to apply the project migrations.
+
     python manage.py migrate
 
-### 6 Run
+### 7 Run
 
     python manage.py runserver
-
-[0]: https://github.com/henriquebastos/python-decouple
