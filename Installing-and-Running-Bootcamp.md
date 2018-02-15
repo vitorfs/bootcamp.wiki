@@ -55,3 +55,6 @@ After connecting the database, remember to apply the project migrations.
 ### 7 Run
 
     python manage.py runserver
+
+### 8 Deployment considerations
+To deploy Bootcamp in production, you need to keep in mind your desired setup for django projects; the only special requirement this platform has is the Redis backend and the recommendation to run on PostgreSQL, beside that, you can use your own ASGI compliant server to allow the django-channels websockets connections to work as intended, also the proxy server you want to use. 
