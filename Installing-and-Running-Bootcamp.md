@@ -30,7 +30,7 @@ For deployment, install the file named `production.txt`:
 ### 4 Python environment variables and database setup
 The project has been conceived to work with PostgreSQL, which you can obtain from their [home page](https://www.postgresql.org/).
 
-As the project uses [python-environ][https://github.com/joke2k/django-environ] you will need to create a file named **.env** at the root of the project with at least the three following values:
+As the project uses [python-environ](https://github.com/joke2k/django-environ) you will need to create a file named **.env** at the root of the project with at least the three following values:
 
     DEBUG=True
     SECRET_KEY=mys3cr3tk3y
