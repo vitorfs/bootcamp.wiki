@@ -27,10 +27,10 @@ For deployment, install the file named `production.txt`:
 
 **Note:** If you are having problems with Pillow installation please take a look at the detailed installation guide in the [documentation](http://pillow.readthedocs.org/en/latest/installation.html)
 
-### 4 Python Decouple and database setup
+### 4 Python environment variables and database setup
 The project has been conceived to work with PostgreSQL, which you can obtain from their [home page](https://www.postgresql.org/).
 
-As the project uses **[python-decouple][https://github.com/henriquebastos/python-decouple]** you will need to create a file named **.env** at the root of the project with at least the three following values:
+As the project uses **[python-environ][https://github.com/joke2k/django-environ]** you will need to create a file named **.env** at the root of the project with at least the three following values:
 
     DEBUG=True
     SECRET_KEY=mys3cr3tk3y
